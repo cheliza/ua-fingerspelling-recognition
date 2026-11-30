@@ -1,0 +1,2 @@
+@mediapipe/tasks-vision 0.10.14 (Apache-2.0), https://www.npmjs.com/package/@mediapipe/tasks-vision
+Покладено локально, щоб веб-інтерфейс працював без доступу до CDN.

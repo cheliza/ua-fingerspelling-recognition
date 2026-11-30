@@ -1,0 +1,170 @@
+{
+ "source": "A Multimodal Corpus of Ukrainian Dactyls (Zenodo, DOI 10.5281/zenodo.17618406), CC BY 4.0",
+ "letters": [
+  {
+   "letter": "А",
+   "file": "00.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Б",
+   "file": "01.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "В",
+   "file": "02.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Г",
+   "file": "03.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ґ",
+   "file": "04.jpg",
+   "dynamic": true
+  },
+  {
+   "letter": "Д",
+   "file": "05.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Е",
+   "file": "06.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Є",
+   "file": "07.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ж",
+   "file": "08.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "З",
+   "file": "09.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "И",
+   "file": "10.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "І",
+   "file": "11.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ї",
+   "file": "12.jpg",
+   "dynamic": true
+  },
+  {
+   "letter": "Й",
+   "file": "13.jpg",
+   "dynamic": true
+  },
+  {
+   "letter": "К",
+   "file": "14.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Л",
+   "file": "15.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "М",
+   "file": "16.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Н",
+   "file": "17.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "О",
+   "file": "18.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "П",
+   "file": "19.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Р",
+   "file": "20.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "С",
+   "file": "21.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Т",
+   "file": "22.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "У",
+   "file": "23.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ф",
+   "file": "24.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Х",
+   "file": "25.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ц",
+   "file": "26.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ч",
+   "file": "27.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ш",
+   "file": "28.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Щ",
+   "file": "29.jpg",
+   "dynamic": true
+  },
+  {
+   "letter": "Ь",
+   "file": "30.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Ю",
+   "file": "31.jpg",
+   "dynamic": false
+  },
+  {
+   "letter": "Я",
+   "file": "32.jpg",
+   "dynamic": false
+  }
+ ]
+}
