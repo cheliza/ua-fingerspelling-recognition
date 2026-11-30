@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# сирий датасет (669 МБ) — кожен завантажує сам із Zenodo
+datasets/*
+!datasets/README.md
+# модель MediaPipe — завантажується download_model.py
+models/*.task
+dataset_structure.txt
+videos_diagnosis.txt
+# випадкові копії файлів інтерфейсу в корені (справжні лежать у web/)
+/app.js
+/index.html
+/style.css
